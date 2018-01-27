@@ -1,6 +1,7 @@
 Welcome to the K-Project wiki!
-* About database
+# About database
 ---
-*** User
-User
- userid:integer username:string comment:text
+### User
+* userid:integer 
+* username:string 
+* comment:text
