@@ -4,3 +4,16 @@ Welcome to the K-Project wiki!
 * userid:integer 
 * username:string 
 * comment:text
+* password_digest:string -> can take the information by [:password]
+* friend:int[] (not done) -> 0==not friend 1==request friend 2==requested friend 3==friends
+* message_id:string[] (not done)
+
+### Message(not done)
+* message_id:string
+* messages:text[] (not considering about the image now)
+* users_id:int[]
+
+### The thing you should do after cloning this file
+-> bundle install
+-> rake migrate
+-> rails s
