@@ -10,7 +10,7 @@ Welcome to the K-Project wiki!
 
 ### Group(not done)
 * group_id:string
-* group_id:int[]
+* group_member:int[]
 
 ### Message(not done)
 * message_text:text[] (not considering about the image now)
