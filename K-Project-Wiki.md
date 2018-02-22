@@ -10,7 +10,8 @@ Welcome to the K-Project wiki!
 
 ### Message(not done)
 * message_id:string
-* messages:text[] (not considering about the image now)
+* message_text:text[] (not considering about the image now)
+* message_user:int[]
 * users_id:int[]
 
 ### The thing you should do after cloning this file
