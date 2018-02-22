@@ -12,7 +12,9 @@ Welcome to the K-Project wiki!
 * group_id:string
 * group_member:int[]
 
+
 ### Message(not done)
+* message_id:int[]
 * message_text:text[] (not considering about the image now)
 * message_user:int[]
 * message_type:char[](not using now but later)
